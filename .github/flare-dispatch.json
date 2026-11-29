@@ -1,0 +1,1 @@
+{"version":1,"runs":[{"recipe":"triage-issues","triggers":["cron","dispatch"],"schedules":[{"cron":"0 * * * *"}]}]}
